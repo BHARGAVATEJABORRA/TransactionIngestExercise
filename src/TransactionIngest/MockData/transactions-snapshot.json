@@ -1,0 +1,34 @@
+[
+  {
+    "transactionId": "T-1001",
+    "cardNumber": "4111111111111111",
+    "locationCode": "NYC-001",
+    "productName": "Coffee",
+    "amount": 6.75,
+    "timestamp": "2026-03-11T15:20:00Z"
+  },
+  {
+    "transactionId": "T-1002",
+    "cardNumber": "5555555555554444",
+    "locationCode": "CHI-010",
+    "productName": "Sandwich",
+    "amount": 7.25,
+    "timestamp": "2026-03-11T14:55:00Z"
+  },
+  {
+    "transactionId": "T-1003",
+    "cardNumber": "4000000000000002",
+    "locationCode": "DAL-002",
+    "productName": "Fuel",
+    "amount": 48.90,
+    "timestamp": "2026-03-11T13:40:00Z"
+  },
+  {
+    "transactionId": "T-1002",
+    "cardNumber": "5555555555554444",
+    "locationCode": "CHI-010",
+    "productName": "Sandwich Combo",
+    "amount": 8.75,
+    "timestamp": "2026-03-11T15:45:00Z"
+  }
+]
